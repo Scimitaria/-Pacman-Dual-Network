@@ -1,4 +1,5 @@
 #!/bin/zsh
+set -euo pipefail
 
 function median {
     sorted_data=(${(n)$1});
