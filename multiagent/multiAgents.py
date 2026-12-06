@@ -667,8 +667,6 @@ class QLearningAgent(Agent):
 
     Framework version: python pacman.py -p ApproximateQAgent -a extractor=SimpleExtractor -x 50 -n 60 -l mediumClassic
     """
-    #TODO:
-    # Train on other boards
     def __init__(self, q_table=None, fixedPolicy=None):
         self.alpha   = 0.2 # learning rate    - determines impact of new information
         self.gamma   = 0.8 # discount         - balances immediate and future rewards
