@@ -668,7 +668,6 @@ class QLearningAgent(Agent):
     Framework version: python pacman.py -p ApproximateQAgent -a extractor=SimpleExtractor -x 50 -n 60 -l mediumClassic
     """
     #TODO:
-    # Show breakdown of strategies used (via flags?)
     # Train on other boards
     def __init__(self, q_table=None, fixedPolicy=None):
         self.alpha   = 0.2 # learning rate    - determines impact of new information
@@ -833,7 +832,7 @@ class QLearningAgent(Agent):
         self.policyLog[policy] += 1
     def logFallbacks(self, label):
         pct = 100 * self.randomFallbacks / self.policyCalls if self.policyCalls else 0
-        tPrint(f"[{label}] getBestPolicy random fallbacks: {self.randomFallbacks}/{self.policyCalls} ({pct:.1f}%)")
+        tPrint(f"[{label}] getBestPolicy random fallbacks: {self.randomFallbacks}/{self.policyCalls} ({pct:.1f}%)\n")
 
     def getActionFromPolicy(self, state, policy):
         safe_distance = 5

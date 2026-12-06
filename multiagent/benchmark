@@ -23,15 +23,26 @@ function toPercent {
     printf "%d%%" $num
 }
 
+function clearJSON {
+    echo {} > policyLog.json
+}
 function printJSON {
-    policyLog=$(<'policyLog.json')
+    #Extract total
+    total=$(jq '.Total' policyLog.json)
+    sed -i '' '/Total/d' policyLog.json
+
     echo "Policy frequencies:"
-    echo "$policyLog" | jq -r 'to_entries | sort_by(.value, .key)[] | "\(.key): \(.value)"'
+    while IFS=$'\t' read -r key value; do
+        freq=$( toPercent $(( $value.0 / $total.0 )) )
+        echo "${(r:12:)key} | $freq"
+    done < <(jq -r 'to_entries[] | [.key, .value] | @tsv' policyLog.json)
+
+    #Print values:
+    #policyLog=$(<'policyLog.json')
+    #echo "$policyLog" | jq -r 'to_entries | sort_by(.value, .key)[] | "\(.key): \(.value)"'
 }
 
 numGames=100
-
-echo {} > policyLog.json
 
 function analyze {
     out=$(python pacman.py --numGames $numGames --quietTextGraphics --parallel --pacman $1)
@@ -45,6 +56,17 @@ function analyze {
         echo "$2 Agent Average Score: $extracted"
     fi 
 }
+function analyze-Q {
+    clearJSON
+
+    mv "q-$1.json" q.json
+    echo ""
+    echo Benchmark:
+    analyze QLearningAgent "Q-Learning ($1 Epochs)"
+    mv q.json "q-$1.json"
+
+    printJSON
+}
 
 #analyze RandomAgent "Random Action"
 analyze AStarAgent "A*"
@@ -52,24 +74,11 @@ analyze AStarAgent "A*"
 
 mv q.json tmp.json
 
-mv q-10.json q.json
-analyze QLearningAgent "Q-Learning (10 Epochs)"
-mv q.json q-10.json
-mv q-100.json q.json
-analyze QLearningAgent "Q-Learning (100 Epochs)"
-mv q.json q-100.json
-mv q-1000.json q.json
-analyze QLearningAgent "Q-Learning (1000 Epochs)"
-mv q.json q-1000.json
-mv q-10000.json q.json
-analyze QLearningAgent "Q-Learning (10000 Epochs)"
-mv q.json q-10000.json
-mv q-100000.json q.json
-analyze QLearningAgent "Q-Learning (100000 Epochs)"
-mv q.json q-100000.json
-
-echo " "
+analyze-Q 10
+analyze-Q 100
+analyze-Q 1000
+analyze-Q 10000
+analyze-Q 100000
 
 mv tmp.json q.json
-printJSON
-echo {} > policyLog.json
+clearJSON
