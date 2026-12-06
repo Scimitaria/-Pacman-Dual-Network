@@ -591,7 +591,7 @@ class naiveQLearningAgent(Agent):
         self.alpha   = 0.8 # learning rate    - determines impact of new information
         self.gamma   = 0.3 # discount         - balances immediate and future rewards
         self.epsilon = 0.3 # exploration prob - decides whether a random action is chosen
-        self.epochs = 0
+        self.epochs = 100080
         self.gameDepth = 100
 
         self.actions = ['North','South','East','West','Stop']
@@ -667,11 +667,13 @@ class QLearningAgent(Agent):
 
     Framework version: python pacman.py -p ApproximateQAgent -a extractor=SimpleExtractor -x 50 -n 60 -l mediumClassic
     """
+    #TODO:
+    # Show breakdown of strategies used (via flags?)
+    # Train on other boards
     def __init__(self, q_table=None, fixedPolicy=None):
         self.alpha   = 0.2 # learning rate    - determines impact of new information
         self.gamma   = 0.8 # discount         - balances immediate and future rewards
         self.epsilon = 0.3 # exploration prob - decides whether a random action is chosen
-        self.epochs  = 0 
         self.epochs  = 0
         self.gameDepth = 100
         self.syncEvery = 10
@@ -684,6 +686,14 @@ class QLearningAgent(Agent):
         self.lastScore  = 0 # game score when the previous policy was chosen, for the reward delta
 
         self.policies = ["Eat pellets","Chase ghosts","Eat capsules","Flee ghosts"]
+        try:
+            with open('policyLog.json','r') as q: self.policyLog = json.load(q)
+        except:
+            self.policyLog = {}
+        self.policyLog.setdefault('Total',0)
+        self.policyLog.setdefault('Random',0)
+        for policy in self.policies: self.policyLog.setdefault(policy,0)
+
 
         # Baseline mode: -a fixedPolicy=random or -a "fixedPolicy=Eat pellets" (any name from self.policies)
         # Skips training and the Q-table entirely; every move uses that policy (or a random one each move)
@@ -811,13 +821,20 @@ class QLearningAgent(Agent):
         policies = self.getPolicyQs(state) if state in self.q_table else {}
         if not policies:
             self.randomFallbacks += 1
+            self.updatePolicyLog('Random')
             return random.choice(self.policies)
         best = max(policies.values())
-        return random.choice([policy for policy, q in policies.items() if q == best]) # random tie-break
+        choice = random.choice([policy for policy, q in policies.items() if q == best]) # random tie-break
+        self.updatePolicyLog(choice)
+        return choice
 
+    def updatePolicyLog(self, policy):
+        self.policyLog['Total'] += 1
+        self.policyLog[policy] += 1
     def logFallbacks(self, label):
         pct = 100 * self.randomFallbacks / self.policyCalls if self.policyCalls else 0
         tPrint(f"[{label}] getBestPolicy random fallbacks: {self.randomFallbacks}/{self.policyCalls} ({pct:.1f}%)")
+
     def getActionFromPolicy(self, state, policy):
         safe_distance = 5
         pacman = state.getPacmanPosition()
@@ -858,7 +875,7 @@ class QLearningAgent(Agent):
 
     def save_q_table(self,table):
         q_table_json = { json.dumps(key): value for key, value in self.q_table.items() }
-        with open(f"{table}.json", "w") as file: 
+        with open(f"{table}.json", "w") as file:
             file.seek(0)
             file.truncate()
             json.dump(q_table_json, file, indent=4)
@@ -895,7 +912,6 @@ class QLearningAgent(Agent):
         self.isLearning = True
         ClassicGameRules().newGame(layout, self, ghosts, textDisplay.NullGraphics(), quiet=True).run()
         self.isLearning = False
-
     def trainWorker(self,q_table, layout, numGhosts, games):
         "Runs in its own process: plays training games on a private copy of the table, returns ({(state, policy): (q, visits)}, (policyCalls, randomFallbacks))"
         agent = QLearningAgent(q_table=q_table)
@@ -903,7 +919,6 @@ class QLearningAgent(Agent):
         for _ in range(games): agent.playTrainingGame(layout, numGhosts)
         qs = { (qState, policy): (agent.q_table[qState][policy], n) for (qState, policy), n in agent.visits.items() }
         return qs, (agent.policyCalls, agent.randomFallbacks)
-
     def train(self, state):
         "Each epoch is a full game played through game.py"
         layout = state.data.layout
@@ -935,12 +950,12 @@ class QLearningAgent(Agent):
                     if saved:
                         self.save_q_table(f"q-{inc}")
                         lastCheckpoint = inc
-                    tPrint(f"Epochs: {done}/{self.epochs} and saved: {saved} to q-{inc}")
+                    tPrint(f"Epochs: {done}/{self.epochs}")
+                    #tPrint(f"Epochs: {done}/{self.epochs} and saved: {saved} to q-{inc}")
         self.logFallbacks("training")
         self.policyCalls = 0 # reset so the real game is counted separately
         self.randomFallbacks = 0
         self.save_q_table('q')
-
     def final(self, state):
         "Called by game.py when a game ends"
         if not self.isLearning:
@@ -973,4 +988,8 @@ class QLearningAgent(Agent):
             self.lastQState = qState
             self.lastPolicy = policy
             self.lastScore  = state.getScore()
+
+        with open("policyLog.json", "w") as file:
+            json.dump(self.policyLog, file, indent=4)
+
         return self.getActionFromPolicy(state,policy)

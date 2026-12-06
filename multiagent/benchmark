@@ -23,7 +23,15 @@ function toPercent {
     printf "%d%%" $num
 }
 
+function printJSON {
+    policyLog=$(<'policyLog.json')
+    echo "Policy frequencies:"
+    echo "$policyLog" | jq -r 'to_entries | sort_by(.value, .key)[] | "\(.key): \(.value)"'
+}
+
 numGames=100
+
+echo {} > policyLog.json
 
 function analyze {
     out=$(python pacman.py --numGames $numGames --quietTextGraphics --parallel --pacman $1)
@@ -56,5 +64,12 @@ mv q.json q-1000.json
 mv q-10000.json q.json
 analyze QLearningAgent "Q-Learning (10000 Epochs)"
 mv q.json q-10000.json
+mv q-100000.json q.json
+analyze QLearningAgent "Q-Learning (100000 Epochs)"
+mv q.json q-100000.json
+
+echo " "
 
 mv tmp.json q.json
+printJSON
+echo {} > policyLog.json
