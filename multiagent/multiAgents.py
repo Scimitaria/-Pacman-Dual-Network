@@ -380,7 +380,6 @@ class AStarAgent(Agent):
             current=came_from[current]
             path.insert(0,current)
         return path
-
     def AStar(self,pos,goal,state):
         "Returns the first state towards the closest food"
         assert BOARD_DATA is not None
@@ -427,6 +426,22 @@ class AStarAgent(Agent):
                 maxPos = neighbor
         return posToMove(pos,maxPos)
 
+    def updatePolicyLog(self, policy):
+        #For some reason, this always outputs Flee, even though that's demonstrable untrue
+        policies = ["Eat pellets","Chase ghosts","Eat capsules","Flee ghosts"]
+        try:
+            with open('policyLog.json','r') as q: policyLog = json.load(q)
+        except:
+            policyLog = {}
+        policyLog.setdefault('Total',0)
+        for p in policies: policyLog.setdefault(p,0)
+
+        policyLog['Total'] += 1
+        policyLog[policy] += 1
+
+        with open("policyLog.json", "w") as file:
+            json.dump(policyLog, file, indent=4)
+
     def getAction(self, state):
         if False:pass#not state.isJunction() and self.last_action is not None: return self.last_action
         else:
@@ -455,13 +470,17 @@ class AStarAgent(Agent):
             assert closestState is not None
             if closestState.scaredTimer > 1:
                 #Chase vulnerable ghosts
+                self.updatePolicyLog("Chase ghosts")
                 return self.AStar(pacman,normalizePos(closestGhost),state)
             if closestGhosts:
                 #Run away if ghosts are close
+                self.updatePolicyLog("Flee ghosts")
                 return self.flee(pacman,closestGhosts,state)
             if closestCapsule is not None:
                 #Eat capsules
+                self.updatePolicyLog("Eat capsules")
                 return self.AStar(pacman,closestCapsule,state)
+            self.updatePolicyLog("Eat pellets")
             return self.AStar(pacman,closestFood,state)
 
 class randStateAgent(Agent):
