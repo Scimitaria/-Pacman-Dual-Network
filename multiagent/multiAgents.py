@@ -610,7 +610,7 @@ class naiveQLearningAgent(Agent):
         self.alpha   = 0.8 # learning rate    - determines impact of new information
         self.gamma   = 0.3 # discount         - balances immediate and future rewards
         self.epsilon = 0.3 # exploration prob - decides whether a random action is chosen
-        self.epochs = 100080
+        self.epochs = 0
         self.gameDepth = 100
 
         self.actions = ['North','South','East','West','Stop']
@@ -679,7 +679,7 @@ class naiveQLearningAgent(Agent):
         return self.getBestLegalAction(self.assembleTableState(state),state.getLegalActions())
 
 class QLearningAgent(Agent):
-    """
+    """TODO: potential overfitting to level; train on multiple
     Uses a Q-learning algorithm to select the best policy
 
     Reference: https://www.geeksforgeeks.org/machine-learning/q-learning-in-python/
@@ -752,7 +752,6 @@ class QLearningAgent(Agent):
             current=came_from[current]
             path.insert(0,current)
         return path
-
     def AStar(self,pos,goal,state):
         "Returns the first state towards the closest food"
         assert BOARD_DATA is not None
@@ -785,7 +784,6 @@ class QLearningAgent(Agent):
                     if not visited.contains(neighbor):
                         visited.push(neighbor)
         raise StopIteration("A* did not reach the goal state")
-
     def flee(self,pos,ghosts,state):
         "Runs away as efficiently as possible"
         if not ghosts: return random.choice(state.getLegalPacmanActions())
@@ -800,7 +798,6 @@ class QLearningAgent(Agent):
                 maxDist = dist
                 maxPos = neighbor
         return posToMove(pos,maxPos)
-
 
     def getAStarDirection(self, pacman, pos, state):
         "First move on the A* path from pacman to pos (North/South/East/West)"
@@ -944,6 +941,7 @@ class QLearningAgent(Agent):
             for epoch in range(self.epochs):
                 tPrint(f"Epochs: {epoch}")
                 self.playTrainingGame(layout, numGhosts)
+                if epoch > 1 and (str(epoch) == "1" + "0" * (len(str(epoch)) - 1)): self.save_q_table(f"q-{epoch}")
         else:
             workers = os.cpu_count() or 1
             done = 0

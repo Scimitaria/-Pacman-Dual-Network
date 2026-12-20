@@ -1,0 +1,2269 @@
+{
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 10.015216688125074,
+        "Chase ghosts": 12.87265593858336,
+        "Eat pellets": 4.997784997809357,
+        "Eat capsules": 7.013722192693038
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 9.077118719066757,
+        "Eat pellets": 16.597490159701984,
+        "Flee ghosts": 7.325111954634662,
+        "Eat capsules": 1.2508718957747877
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 12.009979132943954,
+        "Chase ghosts": 15.720084334514025,
+        "Eat capsules": 5.151292375594864,
+        "Flee ghosts": 6.7937349676785885
+    },
+    "[\"North\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 15.258120858915513,
+        "Flee ghosts": 3.1324799999999997,
+        "Eat capsules": 4.1684483758528925,
+        "Eat pellets": 15.107771472254894
+    },
+    "[\"West\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 1.8,
+        "Eat pellets": 0.08800000000000004
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 3.1387118673920003,
+        "Eat capsules": 6.202517867321878
+    },
+    "[\"East\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"West\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8,
+        "Chase ghosts": -0.2,
+        "Eat capsules": 0.3184000000000001
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 5.446140025053119,
+        "Chase ghosts": 3.5279999999999996,
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Chase ghosts": 43.017920000000004,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"nextto\", true]]]": {
+        "Chase ghosts": 41.800000000000004
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 8.530739712,
+        "Chase ghosts": 2.8560000000000003
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 11.080000000000004,
+        "Chase ghosts": 5.1868799999999995
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 7.928000000000001
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", true], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 42.05088000000001,
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 2.0933333333333333,
+        "Flee ghosts": -0.2,
+        "Eat pellets": -0.2,
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Eat capsules": -96.76
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 2.08224,
+        "Chase ghosts": 16.218617960031352,
+        "Eat capsules": 3.3776690194519565,
+        "Eat pellets": 2.088
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 7.810049745387045,
+        "Eat capsules": 10.09930386102341,
+        "Eat pellets": 3.592867584273263
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 2.0933333333333333,
+        "Eat pellets": 2.59138456272896,
+        "Flee ghosts": -0.2,
+        "Chase ghosts": 9.491978741005251
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 4.6224,
+        "Chase ghosts": 1.8,
+        "Flee ghosts": 2.0933333333333333
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"nextto\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Eat pellets": -100.2
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 7.856327622110831,
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 2.7048000000000005,
+        "Eat capsules": 7.678362648319052,
+        "Chase ghosts": 10.908594365128952
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 7.380248997268762,
+        "Eat pellets": 7.673924900805653,
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 5.438169667004007
+    },
+    "[\"North\", [\"South\", \"South\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 1.8,
+        "Eat pellets": 3.5814528
+    },
+    "[\"East\", [\"South\", \"East\"], [[\"East\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"South\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 0.08800000000000004
+    },
+    "[\"East\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"South\", \"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 3.5740800000000004,
+        "Eat capsules": -0.2,
+        "Eat pellets": 3.6277867520000004
+    },
+    "[\"East\", [\"South\", \"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 5.528900403436571
+    },
+    "[\"South\", [\"South\", \"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 6.0851685171200005,
+        "Chase ghosts": 6.382656,
+        "Eat pellets": 2.7165312000000004
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8,
+        "Eat capsules": 5.755243136143722,
+        "Eat pellets": 2.04448
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 6.091119513600002,
+        "Flee ghosts": 2.2798332928000002,
+        "Chase ghosts": -0.2,
+        "Eat pellets": 8.886073243991149
+    },
+    "[\"East\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 1.8,
+        "Eat capsules": -0.18592
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 3.5279999999999996,
+        "Chase ghosts": 2.6773502877696003,
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 4.770575639653055,
+        "Eat pellets": -0.2,
+        "Flee ghosts": 3.359760780873434
+    },
+    "[\"North\", [\"North\", \"North\"], [[\"West\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": -0.2,
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"North\", \"North\"], [[\"South\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": -0.2,
+        "Flee ghosts": 2.088
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"South\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"East\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 7.22352384,
+        "Eat capsules": 0.08800000000000004
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 3.8243410628555075,
+        "Eat pellets": 0.8,
+        "Eat capsules": 1.1997607808734339,
+        "Flee ghosts": 9.74850488045896
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 2.6224,
+        "Flee ghosts": 3.0479999999999996
+    },
+    "[\"West\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Flee ghosts": 0.8
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 2.1340800000000004
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 4.520033248903168,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat capsules": -0.2,
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 0.8
+    },
+    "[\"East\", [\"South\"], [[\"East\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Eat pellets": 2.4429440000000002
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Chase ghosts": 0.0547200000000001
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", true], [\"West\", \"nextto\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", true], [\"West\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", true], [\"North\", \"near\", true]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"near\", true], [\"North\", \"near\", true]]]": {
+        "Eat pellets": 39.800000000000004
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", false], [\"West\", \"near\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [\"South\"], [[\"East\", \"near\", false], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"near\", false], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": 4.99889252352
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"nextto\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 0.3184000000000001
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 5.153856
+    },
+    "[\"East\", [\"South\"], [[\"South\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", false], [\"North\", \"far\", true]]]": {
+        "Eat pellets": -0.2,
+        "Eat capsules": 2.6224
+    },
+    "[\"East\", [\"South\"], [[\"East\", \"near\", false], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 1.9984000000000002
+    },
+    "[\"South\", [\"East\"], [[\"East\", \"near\", false], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 2.4707712
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 1.8,
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [], [[\"North\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 1.8,
+        "Eat capsules": 6.555843071999999
+    },
+    "[\"East\", [], [[\"West\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 5.1868799999999995,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [], [[\"West\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"North\", [], [[\"South\", \"far\", true], [\"North\", \"near\", true]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"West\", [], [[\"South\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Chase ghosts": 1.25408
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Chase ghosts": -0.36000000000000004,
+        "Flee ghosts": -0.2,
+        "Eat pellets": -0.2,
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [], [[\"South\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Eat pellets": -0.2,
+        "Eat capsules": -0.2
+    },
+    "[\"North\", [], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 2.8104706389333334,
+        "Eat pellets": 0.8
+    },
+    "[\"East\", [], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 1.6679206434133336,
+        "Flee ghosts": 2.0980266666666667,
+        "Eat capsules": -0.35531379903692806
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": -0.03744033095679995,
+        "Flee ghosts": 7.114220666382619,
+        "Eat capsules": 2.088
+    },
+    "[\"South\", [], [[\"South\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [], [[\"South\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 2.57478016
+    },
+    "[\"South\", [], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 5.5366272,
+        "Chase ghosts": 10.86101632165443,
+        "Eat pellets": 3.112,
+        "Eat capsules": 5.914695360505086
+    },
+    "[\"West\", [], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": -0.2,
+        "Flee ghosts": -0.2
+    },
+    "[\"South\", [], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"South\", [], [[\"South\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [], [[\"West\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Eat pellets": 2.539584
+    },
+    "[\"West\", [], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": -0.2,
+        "Eat pellets": -0.2
+    },
+    "[\"West\", [], [[\"West\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 1.2400000000000002,
+        "Eat pellets": 4.6224,
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 15.40809713604917,
+        "Chase ghosts": 3.0864,
+        "Eat pellets": -0.2,
+        "Eat capsules": 3.999831038957977
+    },
+    "[\"West\", [], [[\"West\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": -0.2,
+        "Eat capsules": 6.3196031999999995,
+        "Chase ghosts": 2.08224
+    },
+    "[\"West\", [], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": -0.2,
+        "Chase ghosts": -0.2,
+        "Eat capsules": 3.812922347821465,
+        "Flee ghosts": 4.0220260489035775
+    },
+    "[\"West\", [], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": -0.2,
+        "Eat pellets": 5.749420236676911,
+        "Flee ghosts": 3.3615796019200004
+    },
+    "[\"South\", [], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 3.5279999999999996
+    },
+    "[\"South\", [], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 3.52288,
+        "Chase ghosts": 2.9347159203839994,
+        "Eat pellets": 0.08800000000000004
+    },
+    "[\"North\", [], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 56.303871733226494,
+        "Eat pellets": 4.368669866666667,
+        "Flee ghosts": 1.5635839999999996,
+        "Chase ghosts": 0.01094400000000001
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 5.460016307611224,
+        "Chase ghosts": 6.4734104608898,
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 0.96704
+    },
+    "[\"West\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 2.359000109056
+    },
+    "[\"North\", [\"South\", \"West\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 3.68672
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat capsules": 2.088,
+        "Chase ghosts": 3.24
+    },
+    "[\"East\", [\"South\"], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 3.3541760000000003
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 8.20878978945147,
+        "Chase ghosts": 5.869379219133102,
+        "Eat capsules": 5.081254715527005,
+        "Flee ghosts": 2.088
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 2.291246450284954,
+        "Flee ghosts": 5.834506751999999,
+        "Eat capsules": 6.712464502849537
+    },
+    "[\"South\", [\"South\"], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 5.612864
+    },
+    "[\"South\", [\"South\"], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 1.6071552000000002,
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\"], [[\"North\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": 0.3184000000000001
+    },
+    "[\"North\", [\"South\"], [[\"East\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8,
+        "Eat pellets": 9.190108393075112,
+        "Chase ghosts": 3.7216978649171217,
+        "Eat capsules": 0.12010444800000003
+    },
+    "[\"East\", [\"South\"], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8,
+        "Eat capsules": 0.07105280000000005
+    },
+    "[\"East\", [\"East\"], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 5.8087552
+    },
+    "[\"East\", [\"East\"], [[\"West\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 2.7626112000000003
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"East\", [\"South\"], [[\"West\", \"nextto\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"East\"], [[\"West\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 3.24
+    },
+    "[\"North\", [\"East\"], [[\"West\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"East\", [\"East\"], [[\"West\", \"nextto\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"West\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"North\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.2400000000000002
+    },
+    "[\"West\", [\"East\"], [[\"North\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 0.08800000000000004
+    },
+    "[\"East\", [\"East\"], [[\"North\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"North\", [\"South\"], [[\"North\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 1.81408
+    },
+    "[\"South\", [\"South\"], [[\"North\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": -0.2,
+        "Flee ghosts": 2.088,
+        "Eat capsules": 3.507264
+    },
+    "[\"North\", [\"South\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"South\", [\"South\"], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.2400000000000002
+    },
+    "[\"West\", [], [[\"North\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [], [[\"East\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 7.425030123520001,
+        "Chase ghosts": 2.7229926400000006,
+        "Eat capsules": 0.08800000000000004
+    },
+    "[\"North\", [], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 3.24,
+        "Eat pellets": 6.892933729861873,
+        "Chase ghosts": 1.4095458291092715
+    },
+    "[\"East\", [], [[\"East\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 4.371600384
+    },
+    "[\"West\", [], [[\"East\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [], [[\"East\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 3.24,
+        "Eat pellets": -0.2
+    },
+    "[\"South\", [], [[\"East\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 0.5731200000000003
+    },
+    "[\"North\", [], [[\"South\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat capsules": -0.2,
+        "Chase ghosts": -0.0056106666666666345,
+        "Flee ghosts": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 2.3184,
+        "Eat pellets": 2.088
+    },
+    "[\"North\", [], [[\"East\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [], [[\"South\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": -0.2,
+        "Flee ghosts": 1.9731584
+    },
+    "[\"West\", [], [[\"South\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 2.3184
+    },
+    "[\"South\", [], [[\"East\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": 1.9984000000000002,
+        "Chase ghosts": 4.272190642421685
+    },
+    "[\"South\", [], [[\"North\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": 0.08800000000000004,
+        "Eat pellets": 8.825698317401512,
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [], [[\"North\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": -0.2,
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [], [[\"East\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [], [[\"East\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"West\", [], [[\"East\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"East\", [], [[\"East\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Chase ghosts": -100.2
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 3.24,
+        "Chase ghosts": 1.8,
+        "Eat capsules": 3.24
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat pellets": 1.8,
+        "Eat capsules": 1.8,
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8,
+        "Eat capsules": 3.24
+    },
+    "[\"West\", [\"West\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Eat capsules": 2.11946397646848
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 2.5503049143982492
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"far\", true], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 4.6049183539200005
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", true], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 1.8,
+        "Eat pellets": 2.6299008
+    },
+    "[\"East\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 2.6299008
+    },
+    "[\"South\", [\"West\"], [[\"West\", \"near\", true], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"West\", [\"West\"], [[\"South\", \"near\", true], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 41.800000000000004
+    },
+    "[\"West\", [\"West\"], [[\"South\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 3.24
+    },
+    "[\"North\", [\"West\"], [[\"East\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 1.2400000000000002,
+        "Chase ghosts": -0.2
+    },
+    "[\"West\", [\"North\"], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 5.08421376,
+        "Eat capsules": 1.8,
+        "Flee ghosts": 2.1340800000000004
+    },
+    "[\"West\", [\"West\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 1.8,
+        "Flee ghosts": 1.8,
+        "Chase ghosts": 1.9984000000000002
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 1.2032,
+        "Eat pellets": 1.2400000000000002,
+        "Eat capsules": 3.667776
+    },
+    "[\"East\", [], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Chase ghosts": 3.6414593349030904,
+        "Flee ghosts": 16.63097485828011,
+        "Eat pellets": 10.129225067956686,
+        "Eat capsules": 9.245746794252401
+    },
+    "[\"South\", [], [[\"South\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [], [[\"East\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Flee ghosts": 1.8,
+        "Eat pellets": 3.7584
+    },
+    "[\"East\", [], [[\"South\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Eat pellets": 3.5279999999999996
+    },
+    "[\"South\", [], [[\"South\", \"near\", true], [\"South\", \"near\", true]]]": {
+        "Eat capsules": 1.8,
+        "Flee ghosts": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"near\", true], [\"East\", \"near\", true]]]": {
+        "Flee ghosts": -0.14368,
+        "Eat pellets": -0.2,
+        "Eat capsules": 31.64
+    },
+    "[\"North\", [], [[\"South\", \"near\", true], [\"South\", \"near\", true]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 1.8,
+        "Eat capsules": 3.9113086935996577
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Flee ghosts": 1.2400000000000002,
+        "Chase ghosts": 3.24
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [], [[\"West\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [], [[\"South\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Flee ghosts": -0.11552,
+        "Chase ghosts": -0.18592,
+        "Eat capsules": 3.24
+    },
+    "[\"West\", [], [[\"South\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"West\", [], [[\"West\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Chase ghosts": -0.2,
+        "Eat capsules": 0.872896,
+        "Eat pellets": 1.25408
+    },
+    "[\"West\", [], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 3.7338240000000003
+    },
+    "[\"South\", [], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.0224
+    },
+    "[\"South\", [], [[\"South\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 136.0168
+    },
+    "[\"South\", [], [[\"South\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Eat capsules": -98.2
+    },
+    "[\"West\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 3.1293165772800005,
+        "Eat pellets": 11.55655424686783,
+        "Eat capsules": -0.149056
+    },
+    "[\"West\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 2.3184
+    },
+    "[\"East\", [\"South\", \"North\"], [[\"East\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 2.36448
+    },
+    "[\"East\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 2.088
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat pellets": 1.8,
+        "Flee ghosts": -0.2,
+        "Chase ghosts": -0.2,
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"North\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"West\", \"North\"], [[\"North\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.4839919616000001,
+        "Flee ghosts": 5.739564544,
+        "Eat pellets": 0.40871680000000005
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 41.800000000000004,
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 3.5279999999999996,
+        "Chase ghosts": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 3.48448,
+        "Eat capsules": 5.36674089004124
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 3.26688,
+        "Chase ghosts": 7.831286895115715,
+        "Eat pellets": 2.7565181031491073
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8,
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"South\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 1.8,
+        "Eat capsules": 4.558838353920001
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": -0.2,
+        "Flee ghosts": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": 3.112,
+        "Eat pellets": -0.2,
+        "Chase ghosts": 3.5279999999999996
+    },
+    "[\"North\", [\"North\"], [[\"West\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 2.088
+    },
+    "[\"West\", [\"West\"], [[\"South\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 3.24
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 3.24
+    },
+    "[\"North\", [\"West\"], [[\"East\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 2.012694283392528
+    },
+    "[\"North\", [\"North\"], [[\"East\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"East\"], [[\"East\", \"far\", false], [\"South\", \"near\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"East\", [\"West\"], [[\"North\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"West\"], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 2.088
+    },
+    "[\"South\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 1.8,
+        "Eat capsules": 0.6870400000000001
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 2.088,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 2.0933333333333333,
+        "Chase ghosts": -0.2,
+        "Eat pellets": 1.7948563458556714
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": -96.76
+    },
+    "[\"East\", [\"South\", \"East\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 3.507264
+    },
+    "[\"North\", [\"South\", \"West\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Eat capsules": -0.2,
+        "Flee ghosts": 1.8,
+        "Eat pellets": 1.0224
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 3.809105923206799,
+        "Chase ghosts": 4.16736
+    },
+    "[\"North\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"South\", \"South\"], [[\"South\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"North\", [\"South\", \"West\"], [[\"East\", \"nextto\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"East\", \"nextto\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"South\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.8,
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 2.8390212730321163
+    },
+    "[\"South\", [\"East\"], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 1.8,
+        "Chase ghosts": -0.2
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat capsules": 1.012106752,
+        "Eat pellets": 1.2400000000000002,
+        "Flee ghosts": 1.2442393600000003,
+        "Chase ghosts": 0.13408000000000003
+    },
+    "[\"East\", [\"East\"], [[\"North\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 5.176759676967322
+    },
+    "[\"North\", [\"East\"], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 2.539584
+    },
+    "[\"North\", [\"West\"], [[\"North\", \"far\", true], [\"North\", \"near\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [\"South\"], [[\"East\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 0.05714483200000005
+    },
+    "[\"East\", [\"East\"], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.659584
+    },
+    "[\"North\", [], [[\"North\", \"nextto\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 41.800000000000004
+    },
+    "[\"North\", [], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": 3.5279999999999996,
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [], [[\"North\", \"far\", false], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 2.088,
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [], [[\"North\", \"far\", false], [\"North\", \"far\", true]]]": {
+        "Eat capsules": 3.24,
+        "Chase ghosts": 1.9698133333333334,
+        "Flee ghosts": -0.2,
+        "Eat pellets": -0.18592
+    },
+    "[\"North\", [], [[\"West\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [], [[\"West\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 1.8,
+        "Chase ghosts": 3.5562112
+    },
+    "[\"North\", [], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8,
+        "Eat capsules": 1.8
+    },
+    "[\"East\", [], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 1.7584
+    },
+    "[\"South\", [], [[\"West\", \"far\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 2.1340800000000004
+    },
+    "[\"South\", [], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.2400000000000002
+    },
+    "[\"West\", [], [[\"West\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": -0.2,
+        "Flee ghosts": -0.2
+    },
+    "[\"South\", [], [[\"North\", \"near\", false], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 2.3184
+    },
+    "[\"North\", [], [[\"South\", \"far\", false], [\"North\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [], [[\"South\", \"far\", false], [\"West\", \"near\", true]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"West\", [], [[\"North\", \"far\", false], [\"West\", \"near\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [], [[\"East\", \"far\", false], [\"West\", \"near\", true]]]": {
+        "Eat capsules": -0.2,
+        "Flee ghosts": -0.2,
+        "Eat pellets": -0.2,
+        "Chase ghosts": -0.2
+    },
+    "[\"West\", [], [[\"South\", \"far\", false], [\"South\", \"nextto\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"West\", [], [[\"South\", \"far\", false], [\"South\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Eat capsules": 2.088
+    },
+    "[\"East\", [], [[\"East\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 4.6224,
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Eat capsules": 7.9446400000000015,
+        "Eat pellets": -0.2
+    },
+    "[\"South\", [], [[\"East\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"South\", [], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": -0.2,
+        "Chase ghosts": -0.2
+    },
+    "[\"South\", [], [[\"North\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": -0.2,
+        "Flee ghosts": 3.24
+    },
+    "[\"West\", [], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [], [[\"East\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Chase ghosts": 4.31408799891456
+    },
+    "[\"North\", [], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 101.80000000000001
+    },
+    "[\"East\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"South\", \"West\"], [[\"West\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Flee ghosts": 3.7819234608398578
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 4.43019046782928
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 1.6640463872000002,
+        "Chase ghosts": 2.5152390144000005
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 5.750904203699815,
+        "Chase ghosts": 11.229746513903907,
+        "Eat pellets": 8.786091690938528
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 3.199674169116363,
+        "Flee ghosts": 13.762750931640733,
+        "Eat capsules": 5.445089031287782
+    },
+    "[\"East\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 0.80012032,
+        "Flee ghosts": 1.3689625600000006,
+        "Eat pellets": 0.2322406400000001
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Chase ghosts": 1.8,
+        "Eat capsules": 3.5279999999999996,
+        "Flee ghosts": 4.508657152
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 3.7584
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Eat pellets": 13.791756800000002,
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"near\", true], [\"North\", \"near\", true]]]": {
+        "Eat capsules": 43.239999999999995,
+        "Chase ghosts": 3.24
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"near\", true], [\"North\", \"near\", true]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"East\", [\"West\"], [[\"East\", \"far\", false], [\"North\", \"near\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"West\"], [[\"East\", \"near\", false], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"West\"], [[\"East\", \"near\", false], [\"West\", \"far\", true]]]": {
+        "Eat pellets": -98.2
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"South\", \"nextto\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"nextto\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 1.8,
+        "Eat capsules": -100.2
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.9301606400000002,
+        "Eat pellets": 2.2018211846413602,
+        "Flee ghosts": 3.9171199999999997
+    },
+    "[\"East\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 1.8,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"West\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 2.088,
+        "Chase ghosts": 2.3184
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"West\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 0.8,
+        "Chase ghosts": -0.2,
+        "Eat capsules": 0.08800000000000004,
+        "Eat pellets": 3.251264
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"South\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"East\", \"West\"], [[\"North\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"South\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [\"East\", \"West\"], [[\"East\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Chase ghosts": -98.2
+    },
+    "[\"West\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 4.063143723114639
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"East\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"East\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"South\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"South\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 8.425292599296
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"East\", \"West\"], [[\"West\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Eat pellets": 3.24
+    },
+    "[\"North\", [\"East\", \"West\"], [[\"West\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\", \"South\"], [[\"South\", \"near\", false], [\"South\", \"near\", false]]]": {
+        "Eat capsules": 0.08800000000000004
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 1.8,
+        "Chase ghosts": 4.873075200000001,
+        "Eat pellets": 2.1340800000000004,
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 3.65472
+    },
+    "[\"South\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 3.7584
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 6.5895391305728
+    },
+    "[\"South\", [\"North\"], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 2.6224
+    },
+    "[\"West\", [\"North\"], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 3.313297195879629
+    },
+    "[\"West\", [\"North\"], [[\"South\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": -0.036416000000000004
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", true], [\"West\", \"far\", true]]]": {
+        "Eat capsules": 5.72832
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", true], [\"West\", \"near\", true]]]": {
+        "Eat pellets": 1.2400000000000002,
+        "Eat capsules": 74.11949824,
+        "Flee ghosts": 1.9176832000000006
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"nextto\", true], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": -0.0015999999999999571
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"near\", true], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 1.8,
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"West\"], [[\"North\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", true], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 0.2482560000000001
+    },
+    "[\"North\", [\"North\"], [[\"East\", \"far\", true], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"North\", [\"West\"], [[\"North\", \"far\", true], [\"South\", \"far\", false]]]": {
+        "Eat capsules": -0.2,
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"West\"], [[\"North\", \"far\", true], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"West\"], [[\"East\", \"far\", true], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 1.92672
+    },
+    "[\"North\", [\"South\"], [[\"North\", \"far\", true], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", true], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 6.790464
+    },
+    "[\"East\", [\"West\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat capsules": 0.08800000000000004
+    },
+    "[\"South\", [], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 4.98728486912
+    },
+    "[\"South\", [], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 2.9597116367778997,
+        "Eat capsules": 7.89087363950471
+    },
+    "[\"North\", [], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat capsules": -0.2,
+        "Chase ghosts": 3.0189040426770064
+    },
+    "[\"North\", [], [[\"South\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [], [[\"East\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": -0.2,
+        "Chase ghosts": -0.2,
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [], [[\"North\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [], [[\"North\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 2.8871552
+    },
+    "[\"East\", [], [[\"East\", \"nextto\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [], [[\"North\", \"nextto\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": -100.2
+    },
+    "[\"East\", [\"South\", \"West\"], [[\"East\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"East\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"South\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 4.379680452816142,
+        "Eat pellets": -0.2
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"East\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"North\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 2.1340800000000004
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 2.088
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"South\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"West\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 2.3596672
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"West\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 2.2195840000000002
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"West\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 2.088
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"South\", \"South\"], [[\"South\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 2.41461504
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"North\"], [[\"West\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 3.6784707543040005
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 3.814488267516282,
+        "Flee ghosts": 12.903917694127099,
+        "Chase ghosts": 0.6420568134571787
+    },
+    "[\"South\", [\"North\"], [[\"West\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"North\"], [[\"South\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 1.8,
+        "Chase ghosts": 3.1469046948495363
+    },
+    "[\"East\", [\"West\"], [[\"West\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"East\", [\"North\"], [[\"South\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 0.36448
+    },
+    "[\"East\", [\"North\"], [[\"South\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Eat pellets": -0.2,
+        "Chase ghosts": -0.2,
+        "Flee ghosts": -0.2,
+        "Eat capsules": -0.000793497599999915
+    },
+    "[\"West\", [\"North\"], [[\"South\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"near\", true], [\"East\", \"near\", true]]]": {
+        "Chase ghosts": -0.2,
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"near\", true], [\"South\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"West\"], [[\"South\", \"near\", true], [\"South\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"West\"], [[\"East\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": -0.0015999999999999571
+    },
+    "[\"South\", [], [[\"South\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"East\", [], [[\"East\", \"near\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 6.008000000000001,
+        "Flee ghosts": 1.4709647164820685,
+        "Chase ghosts": -0.2,
+        "Eat capsules": 0.03535435463713097
+    },
+    "[\"South\", [], [[\"South\", \"near\", true], [\"East\", \"far\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"South\", [], [[\"South\", \"nextto\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 39.800000000000004
+    },
+    "[\"East\", [], [[\"North\", \"far\", false], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"East\", [], [[\"West\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": -0.2,
+        "Chase ghosts": -0.2,
+        "Eat capsules": 0.6129638399999999
+    },
+    "[\"East\", [], [[\"East\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 4.6224
+    },
+    "[\"North\", [], [[\"North\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Eat pellets": -0.1296
+    },
+    "[\"North\", [], [[\"North\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"East\", [], [[\"West\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [], [[\"East\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"West\", [], [[\"West\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 3.5279999999999996,
+        "Chase ghosts": 2.088
+    },
+    "[\"East\", [], [[\"West\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Eat pellets": -0.2
+    },
+    "[\"South\", [], [[\"West\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 83.78848
+    },
+    "[\"West\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 2.088
+    },
+    "[\"West\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 2.8205004716834816
+    },
+    "[\"South\", [\"East\", \"West\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 2.7920000000000003
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 6.077628842594493
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"East\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 2.6571899904
+    },
+    "[\"North\", [\"North\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.528
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 2.72608
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"West\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"West\", \"nextto\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": -100.2
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"East\", [\"South\"], [[\"South\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"South\"], [[\"East\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"East\"], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": -0.19999999999999998,
+        "Chase ghosts": -0.2,
+        "Flee ghosts": 6.658267975679999,
+        "Eat capsules": 0.08800000000000004
+    },
+    "[\"East\", [\"North\"], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 2.539584
+    },
+    "[\"West\", [\"East\"], [[\"North\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 2.03071744
+    },
+    "[\"North\", [\"East\"], [[\"East\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 1.40052224
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat capsules": -0.2,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"East\"], [[\"East\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": -0.2,
+        "Eat capsules": 1.707584,
+        "Flee ghosts": -0.2,
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"East\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [\"East\"], [[\"East\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"North\", [\"East\"], [[\"North\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [\"South\"], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Eat pellets": 2.232
+    },
+    "[\"East\", [\"South\"], [[\"East\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": -0.18592,
+        "Flee ghosts": 3.24,
+        "Eat capsules": 0.48352000000000017
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 0.08800000000000004
+    },
+    "[\"East\", [\"East\"], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 4.6224,
+        "Eat capsules": 2.36448
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", false], [\"South\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"South\"], [[\"South\", \"near\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [\"East\"], [[\"West\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"East\"], [[\"West\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"North\", [\"East\"], [[\"South\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"South\"], [[\"South\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": -0.2,
+        "Chase ghosts": 1.2400000000000002
+    },
+    "[\"East\", [\"East\"], [[\"South\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 2.088
+    },
+    "[\"North\", [\"South\"], [[\"West\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"far\", true], [\"North\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [], [[\"North\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Chase ghosts": 39.92672
+    },
+    "[\"West\", [], [[\"West\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 0.48811775999999996
+    },
+    "[\"North\", [], [[\"North\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 10.301422138284048,
+        "Flee ghosts": 0.5856640000000001
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 4.413504,
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [], [[\"West\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [], [[\"South\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": -0.2,
+        "Flee ghosts": 0.6955391999999998
+    },
+    "[\"West\", [], [[\"West\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": -0.2,
+        "Eat capsules": -0.023308799999999998
+    },
+    "[\"North\", [], [[\"West\", \"far\", true], [\"North\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"far\", true], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [], [[\"South\", \"far\", true], [\"West\", \"nextto\", false]]]": {
+        "Chase ghosts": -98.2
+    },
+    "[\"East\", [\"South\", \"North\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 2.9406379006033925
+    },
+    "[\"South\", [\"East\", \"North\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 3.000510320482714
+    },
+    "[\"North\", [\"South\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat pellets": 3.24
+    },
+    "[\"East\", [\"West\"], [[\"West\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Eat capsules": 1.768
+    },
+    "[\"South\", [\"North\"], [[\"West\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Chase ghosts": 3.1119894215286807
+    },
+    "[\"West\", [\"West\"], [[\"South\", \"near\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"South\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"North\"], [[\"West\", \"near\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 41.800000000000004
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 7.064341519656551,
+        "Eat pellets": 3.195268303931311
+    },
+    "[\"North\", [\"North\"], [[\"East\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 5.1535365120000005
+    },
+    "[\"South\", [], [[\"East\", \"near\", true], [\"East\", \"far\", true]]]": {
+        "Chase ghosts": 2.1340800000000004
+    },
+    "[\"East\", [], [[\"East\", \"near\", true], [\"North\", \"near\", true]]]": {
+        "Flee ghosts": 1.25408
+    },
+    "[\"East\", [], [[\"North\", \"far\", false], [\"North\", \"near\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"North\", [], [[\"North\", \"far\", false], [\"North\", \"near\", true]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"far\", false], [\"East\", \"near\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"near\", false], [\"North\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [], [[\"East\", \"near\", false], [\"West\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [], [[\"East\", \"nextto\", false], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"East\", [], [[\"East\", \"nextto\", false], [\"West\", \"near\", true]]]": {
+        "Eat pellets": -100.2
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 2.0006528
+    },
+    "[\"North\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [\"North\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"East\", \"far\", false], [\"West\", \"near\", false]]]": {
+        "Eat capsules": 2.088
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"nextto\", true], [\"North\", \"near\", true]]]": {
+        "Eat pellets": 41.800000000000004
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", false], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", true]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", false], [\"East\", \"near\", true]]]": {
+        "Eat pellets": 3.24
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"near\", false], [\"East\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [\"South\"], [[\"South\", \"near\", false], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"near\", false], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 3.7584
+    },
+    "[\"West\", [\"North\"], [[\"East\", \"far\", false], [\"East\", \"far\", true]]]": {
+        "Chase ghosts": 2.4707073024
+    },
+    "[\"West\", [\"West\"], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 3.3312678558105606
+    },
+    "[\"East\", [], [[\"North\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat capsules": 3.157780272884925
+    },
+    "[\"West\", [], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 3.008447855656948
+    },
+    "[\"East\", [], [[\"North\", \"nextto\", false], [\"East\", \"near\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [], [[\"West\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Chase ghosts": -98.2
+    },
+    "[\"West\", [\"South\", \"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"South\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"South\", \"North\"], [[\"South\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [\"South\", \"North\"], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Eat capsules": 0.3184000000000001
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"West\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"East\", \"West\"], [[\"West\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 3.5279999999999996,
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"nextto\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"North\", \"North\"], [[\"North\", \"nextto\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 2.5749734400000004
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 3.5363233588884393
+    },
+    "[\"East\", [\"East\", \"North\"], [[\"West\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 2.9903999999999997,
+        "Flee ghosts": 3.0300230941999104
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 6.182810493577421,
+        "Chase ghosts": -0.2
+    },
+    "[\"South\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Flee ghosts": 1.9888000000000001
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 2.8244053909504
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Eat pellets": 2.0688000000000004
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 0.34356787200000016
+    },
+    "[\"East\", [\"North\"], [[\"North\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 0.19087104000000005
+    },
+    "[\"West\", [\"North\"], [[\"South\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 0.08800000000000004
+    },
+    "[\"East\", [\"North\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": -0.2,
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": -0.36000000000000004,
+        "Eat pellets": -0.2
+    },
+    "[\"South\", [\"West\"], [[\"South\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Chase ghosts": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": -0.2,
+        "Chase ghosts": -0.2,
+        "Flee ghosts": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", false], [\"East\", \"near\", false]]]": {
+        "Eat capsules": 7.22352384
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Chase ghosts": -0.2,
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"nextto\", false], [\"East\", \"near\", false]]]": {
+        "Eat capsules": -98.2
+    },
+    "[\"North\", [\"East\", \"North\"], [[\"North\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"North\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"South\", \"North\"], [[\"West\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"South\", \"West\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"West\", [\"South\", \"West\"], [[\"South\", \"near\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 2.3184
+    },
+    "[\"North\", [\"East\", \"West\"], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"South\", \"West\"], [[\"South\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 2.32020224
+    },
+    "[\"West\", [\"East\", \"North\"], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 3.610517867321879
+    },
+    "[\"North\", [\"North\"], [[\"West\", \"far\", true], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": -0.2
+    },
+    "[\"North\", [\"North\"], [[\"West\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Chase ghosts": -0.2,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"East\", [\"North\"], [[\"South\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Flee ghosts": 1.9984000000000002
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Flee ghosts": 3.1375915372229444
+    },
+    "[\"West\", [\"North\"], [[\"North\", \"near\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 43.195268303931314
+    },
+    "[\"South\", [], [[\"North\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [], [[\"North\", \"far\", true], [\"East\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"East\", [], [[\"East\", \"far\", true], [\"East\", \"nextto\", true]]]": {
+        "Eat capsules": 42.345789952000004
+    },
+    "[\"East\", [], [[\"East\", \"far\", true], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 1.57408,
+        "Chase ghosts": 1.3802449940237522
+    },
+    "[\"West\", [], [[\"East\", \"far\", true], [\"East\", \"far\", false]]]": {
+        "Eat pellets": -0.2,
+        "Flee ghosts": 3.213580824790958
+    },
+    "[\"East\", [], [[\"North\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8284817070882817,
+        "Flee ghosts": 2.088
+    },
+    "[\"South\", [], [[\"East\", \"far\", true], [\"East\", \"far\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [], [[\"North\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": -0.2,
+        "Eat pellets": -0.2,
+        "Eat capsules": 3.635530513134126
+    },
+    "[\"East\", [], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Chase ghosts": 12.688980113129475,
+        "Eat capsules": 1.528
+    },
+    "[\"North\", [], [[\"North\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat capsules": -0.2,
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [], [[\"North\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [], [[\"West\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Eat pellets": 3.24
+    },
+    "[\"West\", [], [[\"West\", \"far\", false], [\"South\", \"far\", false]]]": {
+        "Chase ghosts": 2.1340800000000004
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"far\", true]]]": {
+        "Chase ghosts": 2.4725013504
+    },
+    "[\"West\", [\"West\"], [[\"North\", \"nextto\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [\"North\"], [[\"North\", \"near\", true], [\"South\", \"far\", true]]]": {
+        "Eat capsules": 39.800000000000004
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"West\", [\"South\"], [[\"South\", \"far\", false], [\"South\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", false], [\"South\", \"near\", true]]]": {
+        "Chase ghosts": 3.24
+    },
+    "[\"South\", [\"West\"], [[\"West\", \"far\", false], [\"South\", \"nextto\", true]]]": {
+        "Eat capsules": 2.088
+    },
+    "[\"North\", [\"North\"], [[\"North\", \"far\", false], [\"East\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"East\"], [[\"South\", \"far\", false], [\"East\", \"near\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"near\", false], [\"North\", \"near\", true]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [\"West\"], [[\"West\", \"near\", false], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"North\", \"near\", false], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"East\", [\"North\"], [[\"North\", \"far\", false], [\"North\", \"far\", true]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [\"West\"], [[\"West\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [\"North\"], [[\"South\", \"far\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 2.1340800000000004
+    },
+    "[\"East\", [], [[\"South\", \"far\", true], [\"East\", \"far\", true]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"East\", \"nextto\", true]]]": {
+        "Chase ghosts": 41.800000000000004
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"South\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"East\", [], [[\"West\", \"far\", true], [\"West\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [], [[\"East\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"East\", [], [[\"South\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"East\", [], [[\"South\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": -0.032883199999999974
+    },
+    "[\"East\", [], [[\"South\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 3.696448
+    },
+    "[\"South\", [], [[\"South\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [], [[\"West\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": -0.2
+    },
+    "[\"North\", [], [[\"South\", \"far\", true], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"South\", [], [[\"South\", \"far\", true], [\"West\", \"far\", false]]]": {
+        "Chase ghosts": 0.06240000000000001
+    },
+    "[\"West\", [], [[\"West\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"near\", true], [\"East\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 4.392
+    },
+    "[\"North\", [], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.1237759999999999
+    },
+    "[\"South\", [], [[\"West\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [], [[\"West\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": 3.24
+    },
+    "[\"North\", [], [[\"West\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"North\", [], [[\"South\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"South\", [], [[\"West\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [], [[\"North\", \"near\", false], [\"North\", \"far\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"East\", [], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 3.8067840000000004
+    },
+    "[\"North\", [], [[\"North\", \"far\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": -0.2,
+        "Flee ghosts": 1.8
+    },
+    "[\"North\", [], [[\"West\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Eat capsules": 101.80000000000001
+    },
+    "[\"South\", [\"South\"], [[\"South\", \"far\", true], [\"South\", \"near\", true]]]": {
+        "Eat pellets": 3.24
+    },
+    "[\"North\", [\"West\"], [[\"West\", \"near\", true], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": 1.1068800000000003
+    },
+    "[\"South\", [\"West\"], [[\"West\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Eat capsules": 2.8135040000000004
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", true], [\"East\", \"near\", false]]]": {
+        "Eat capsules": 1.8,
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"West\"], [[\"South\", \"near\", true], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"South\", [\"North\"], [[\"South\", \"near\", true], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"North\"], [[\"South\", \"near\", true], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [\"West\"], [[\"East\", \"near\", true], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 2.088
+    },
+    "[\"North\", [\"West\"], [[\"South\", \"near\", true], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"North\", [\"South\"], [[\"South\", \"near\", true], [\"North\", \"near\", false]]]": {
+        "Eat capsules": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"South\", \"near\", true], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"West\", \"near\", true], [\"East\", \"far\", false]]]": {
+        "Flee ghosts": -0.2,
+        "Eat capsules": 39.800000000000004
+    },
+    "[\"East\", [\"West\"], [[\"West\", \"near\", true], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": -0.2
+    },
+    "[\"West\", [\"West\"], [[\"North\", \"far\", false], [\"North\", \"far\", false]]]": {
+        "Flee ghosts": 2.0237952
+    },
+    "[\"North\", [], [[\"East\", \"near\", true], [\"East\", \"far\", true]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [], [[\"West\", \"far\", true], [\"West\", \"near\", true]]]": {
+        "Flee ghosts": 2.376646217714076
+    },
+    "[\"East\", [], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Eat pellets": 6.236251558434756
+    },
+    "[\"South\", [], [[\"North\", \"far\", true], [\"North\", \"near\", true]]]": {
+        "Eat pellets": 0.23422282606199518
+    },
+    "[\"West\", [], [[\"North\", \"far\", true], [\"North\", \"far\", true]]]": {
+        "Chase ghosts": 1.1873602541867767
+    },
+    "[\"West\", [], [[\"East\", \"far\", false], [\"West\", \"far\", false]]]": {
+        "Eat capsules": 5.1576764178431995
+    },
+    "[\"South\", [], [[\"North\", \"near\", false], [\"South\", \"near\", false]]]": {
+        "Flee ghosts": -0.2
+    },
+    "[\"South\", [], [[\"North\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Flee ghosts": 1.8
+    },
+    "[\"South\", [], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"East\", [], [[\"North\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 3.817422950400001
+    },
+    "[\"South\", [], [[\"South\", \"near\", false], [\"West\", \"near\", false]]]": {
+        "Eat capsules": 1.8
+    },
+    "[\"South\", [], [[\"South\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Chase ghosts": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"near\", false], [\"North\", \"near\", false]]]": {
+        "Eat pellets": 1.8
+    },
+    "[\"West\", [], [[\"West\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Eat pellets": 3.24,
+        "Eat capsules": -0.2
+    },
+    "[\"North\", [], [[\"North\", \"near\", false], [\"East\", \"near\", false]]]": {
+        "Flee ghosts": 0.3184000000000001
+    },
+    "[\"North\", [], [[\"North\", \"near\", false], [\"East\", \"far\", false]]]": {
+        "Chase ghosts": 2.088
+    }
+}
