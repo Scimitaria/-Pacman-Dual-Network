@@ -40,7 +40,7 @@ function printJSON {
     #echo "$policyLog" | jq -r 'to_entries | sort_by(.value, .key)[] | "\(.key): \(.value)"'
 }
 
-numGames=100
+numGames=1000
 
 function analyze {
     echo Benchmark:
@@ -66,12 +66,12 @@ function analyze-Q {
     printJSON
 }
 
-#analyze RandomAgent "Random Action"
-#analyze randStateAgent "Random Policy"
-#analyze naiveAStarAgent "A*"
-#echo ""
-#analyze AStarAgent "Policy A*"
-#printJSON
+analyze RandomAgent "Random Action"
+analyze randStateAgent "Random Policy"
+analyze naiveAStarAgent "A*"
+echo ""
+analyze AStarAgent "Policy A*"
+printJSON
 
 mv q.json tmp.json
 
@@ -79,7 +79,7 @@ analyze-Q 10
 analyze-Q 100
 analyze-Q 1000
 analyze-Q 10000
-#analyze-Q 100000
+analyze-Q 100000
 
 mv tmp.json q.json
 clearJSON

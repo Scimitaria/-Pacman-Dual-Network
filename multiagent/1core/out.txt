@@ -1,0 +1,39 @@
+Benchmark:
+Q-Learning (10 Epochs) Agent Win Rate: 18%
+Q-Learning (10 Epochs) Agent Average Score: 374.8
+Policy frequencies:
+Random       | 48.14%
+Eat pellets  | 13.63%
+Chase ghosts | 11.57%
+Eat capsules | 13.39%
+Flee ghosts  | 13.26%
+
+Benchmark:
+Q-Learning (100 Epochs) Agent Win Rate: 22%
+Q-Learning (100 Epochs) Agent Average Score: 379.3
+Policy frequencies:
+Random       | 11.81%
+Eat pellets  | 26.34%
+Chase ghosts | 19.78%
+Eat capsules | 13.34%
+Flee ghosts  | 28.73%
+
+Benchmark:
+Q-Learning (1000 Epochs) Agent Win Rate: 47%
+Q-Learning (1000 Epochs) Agent Average Score: 835.6
+Policy frequencies:
+Random       | 2.13%
+Eat pellets  | 24.59%
+Chase ghosts | 21.80%
+Eat capsules | 20.89%
+Flee ghosts  | 30.59%
+
+Benchmark:
+Q-Learning (10000 Epochs) Agent Win Rate: 72%
+Q-Learning (10000 Epochs) Agent Average Score: 1275.6
+Policy frequencies:
+Random       | 0.18%
+Eat pellets  | 26.60%
+Chase ghosts | 21.39%
+Eat capsules | 20.25%
+Flee ghosts  | 31.57%
